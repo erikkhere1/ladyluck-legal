@@ -1,74 +1,101 @@
-Lady Luck Privacy Policy
+# Lady Luck Privacy Policy
 
-Last Updated: August 5, 2026
+**Last Updated: November 26, 2026**
 
-Introduction
+## Introduction
 
-Lady Luck is a Discord bot designed to provide conversational interactions, entertainment, and community engagement within Discord servers.
+Lady Luck is a Discord bot developed for Low Key Stonks, designed to provide community automation, automated message relaying, conversational interactions, and community engagement within Discord servers.
 
 This Privacy Policy explains what information Lady Luck processes, how it is used, and the choices available to users.
 
-Information We Process
+## Information We Process
 
-When you interact with Lady Luck, we may process:
+When you interact with Lady Luck or participate in a channel where Lady Luck operates, we may process:
 
-Discord User ID
-Discord Server ID
-Discord Channel ID
-Messages intentionally sent to Lady Luck or messages containing supported trigger phrases
-Basic operational metadata necessary for providing the service
+- Discord User IDs
+- Discord Server IDs
+- Discord Channel IDs
+- Discord Role IDs and member role information
+- Discord Message IDs
+- Message content necessary to detect supported commands and trigger phrases
+- Messages and attachments associated with authorized relay requests
+- Basic operational metadata necessary for providing the service
 
-Lady Luck does not collect passwords, payment information, or personal information outside of what Discord provides through its API.
+Lady Luck does not collect passwords, payment information, or personal information from sources outside its service operations.
 
-How Information Is Used
+## How Information Is Used
 
-Information is processed solely to:
+Information is processed to:
 
-Detect supported commands and trigger phrases
-Generate responses
-Maintain limited conversational context where applicable
-Prevent abuse and spam
-Diagnose bugs and improve reliability
-AI Processing
+- Detect supported commands and trigger phrases.
+- Verify authorized users and their permissions.
+- Automatically relay messages and attachments between designated Discord channels.
+- Distribute community updates, market commentary, and educational content.
+- Route messages based on configured keywords and permissions.
+- Generate conversational responses.
+- Maintain limited conversational context where applicable.
+- Prevent abuse, spam, and unauthorized message distribution.
+- Diagnose bugs and improve service reliability.
 
-Some interactions may be securely transmitted to OpenAI's API for the purpose of generating conversational responses.
+## Automated Message Relay System
 
-Only the information necessary to generate a response is transmitted.
+Lady Luck provides an automated message relay system that allows authorized contributors to distribute content using supported triggers, including the "--" marker.
 
-Data Retention
+The application processes relevant message content, attachments, user identifiers, and permission information to determine whether a message is eligible for relaying.
 
-Operational logs and temporary conversation context may be retained for debugging, abuse prevention, and service reliability.
+Messages are forwarded according to configured channel mappings and authorization rules.
+
+Member and role information is used for operational access control and permission verification.
+
+## AI Processing
+
+Some conversational interactions may be transmitted to OpenAI's API for the purpose of generating conversational responses.
+
+Only information necessary to generate a response is transmitted for this purpose.
+
+Discord message content is not used by Lady Luck to train AI or machine learning models.
+
+## Data Storage and Retention
+
+Operational configurations, authorized user identifiers, channel mappings, operational logs, and temporary conversational context may be stored outside of Discord as necessary to provide and maintain the service.
+
+Information is retained only as reasonably necessary for service operation, debugging, security, and abuse prevention.
 
 Data is not sold or used for advertising.
 
-Third Parties
+## Third-Party Service Providers
 
-Lady Luck may use trusted service providers including:
+Lady Luck may use trusted service providers, including:
 
-Discord
-OpenAI
-Railway (hosting)
+- Discord — platform integration and application functionality.
+- OpenAI — AI-powered conversational responses.
+- Railway — application hosting and infrastructure.
 
-These providers may process information necessary for operation of the service.
+These providers may process information necessary for the operation of the service.
 
-Server Administrator Control
+## Server Administrator Control
 
 Server administrators control:
 
-Which servers Lady Luck joins
-Which channels Lady Luck can access
-The permissions granted to Lady Luck
+- Which servers Lady Luck joins.
+- Which channels Lady Luck can access.
+- The permissions granted to Lady Luck.
+- The roles and permissions available within their servers.
 
-Removing the bot immediately ends future access to that server.
+Removing Lady Luck from a server ends its future access to that server through its bot membership.
 
-User Rights
+## User Rights and Data Deletion
 
-If you have questions regarding information processed by Lady Luck, contact:
+Users may contact us to request information about their data, request corrections, or request deletion of their personal data associated with Lady Luck.
+
+Requests will be reviewed and fulfilled where applicable, subject to legitimate operational and legal requirements.
+
+To submit a privacy-related request, contact:
 
 eric@lowkeystonks.com
 
-Changes
+## Changes to This Policy
 
-This Privacy Policy may be updated periodically.
+This Privacy Policy may be updated periodically to reflect changes in Lady Luck's functionality, data processing practices, or applicable requirements.
 
-Continued use of Lady Luck after changes constitutes acceptance of the updated policy.
+The latest version will be made publicly available through Lady Luck's official documentation.
